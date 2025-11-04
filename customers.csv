@@ -1,0 +1,4 @@
+Sno,Customer ID,Customer Name,Customer Email,Customer Address,Product ID,Product Name,Quantity,Product Price,Order ID,Order Date
+1,C101,Alice,alice@gmail.com,Bangalore,P11,Laptop,1,70000,O501,2025-10-01
+2,C102,Bob,bob@gmail.com,Chennai,P12,Mouse,2,500,O502,2025-10-02
+3,C101,Alice,alice@gmail.com,Bangalore,P13,Keyboard,1,1500,O503,2025-10-03
